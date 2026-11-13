@@ -1,0 +1,16 @@
+## 中文文档导航
+
+- [首页](https://github.com/wuhutakeoffyoo/bilibili-qq-group-gatekeeper/wiki/Home)
+- [快速安装与启动](https://github.com/wuhutakeoffyoo/bilibili-qq-group-gatekeeper/wiki/Quick-Start)
+- [配置、迁移与历史](https://github.com/wuhutakeoffyoo/bilibili-qq-group-gatekeeper/wiki/Configuration)
+- [审核规则与恢复](https://github.com/wuhutakeoffyoo/bilibili-qq-group-gatekeeper/wiki/Review-Rules)
+- [拒绝反馈](https://github.com/wuhutakeoffyoo/bilibili-qq-group-gatekeeper/wiki/Rejection-Feedback)
+- [B站凭证管理](https://github.com/wuhutakeoffyoo/bilibili-qq-group-gatekeeper/wiki/Credentials)
+- [管理控制台与API](https://github.com/wuhutakeoffyoo/bilibili-qq-group-gatekeeper/wiki/Admin-Console)
+- [部署、升级与备份](https://github.com/wuhutakeoffyoo/bilibili-qq-group-gatekeeper/wiki/Deployment)
+- [SnowLuma接入与迁移](https://github.com/wuhutakeoffyoo/bilibili-qq-group-gatekeeper/wiki/SnowLuma)
+- [所有权验证与巡检](https://github.com/wuhutakeoffyoo/bilibili-qq-group-gatekeeper/wiki/Ownership-and-Patrol)
+- [系统架构](https://github.com/wuhutakeoffyoo/bilibili-qq-group-gatekeeper/wiki/Architecture)
+- [邮件与磁盘告警](https://github.com/wuhutakeoffyoo/bilibili-qq-group-gatekeeper/wiki/Alerts)
+- [功能状态与验收边界](https://github.com/wuhutakeoffyoo/bilibili-qq-group-gatekeeper/wiki/Validation-Boundaries)
+- [常见问题](https://github.com/wuhutakeoffyoo/bilibili-qq-group-gatekeeper/wiki/FAQ)
